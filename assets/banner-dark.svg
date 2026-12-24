@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Salim Bouateli, systèmes embarqués et robotique">
+<rect width="1200" height="260" rx="12" fill="#0d1117"/>
+<g fill="none" stroke="#26313d" stroke-width="3"><path d="M958 94H912l-44 -44H798"/><path d="M1062 94H1098l44 -44H1200"/><path d="M958 112H920l-22 -22H784"/><path d="M1062 112H1090l22 -22H1200"/><path d="M958 130H928l0 0H770"/><path d="M1062 130H1082l0 0H1200"/><path d="M958 148H920l-22 22H784"/><path d="M1062 148H1090l22 22H1200"/><path d="M958 166H912l-44 44H798"/><path d="M1062 166H1098l44 44H1200"/></g>
+<g fill="#0d1117" stroke="#c9893b" stroke-width="3"><circle cx="798" cy="50" r="5"/><circle cx="784" cy="90" r="5"/><circle cx="770" cy="130" r="5"/><circle cx="784" cy="170" r="5"/><circle cx="798" cy="210" r="5"/></g>
+<g fill="#c9893b"><rect x="950" y="91" width="10" height="6"/><rect x="1060" y="91" width="10" height="6"/><rect x="950" y="109" width="10" height="6"/><rect x="1060" y="109" width="10" height="6"/><rect x="950" y="127" width="10" height="6"/><rect x="1060" y="127" width="10" height="6"/><rect x="950" y="145" width="10" height="6"/><rect x="1060" y="145" width="10" height="6"/><rect x="950" y="163" width="10" height="6"/><rect x="1060" y="163" width="10" height="6"/></g>
+<rect x="958" y="78" width="104" height="104" rx="6" fill="#0d1117" stroke="#3fb68b" stroke-width="3"/>
+<circle cx="972" cy="92" r="4" fill="#3fb68b"/>
+<text x="1010" y="139" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#f0f6fc">SB</text>
+<text x="48" y="118" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="#f0f6fc">Salim Bouateli</text>
+<text x="50" y="162" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#3fb68b">Systèmes embarqués et robotique</text>
+<text x="50" y="200" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#9da7b3">Élève ingénieur en dernière année, ENSEA</text>
+</svg>
