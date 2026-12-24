@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Salim Bouateli, systèmes embarqués et robotique, ENSEA" width="100%">
 </picture>
 
-**Je cherche un stage de fin d'études de 6 mois à partir de fin janvier 2027**, en systèmes embarqués ou en robotique, en Île-de-France.
+**Je cherche un stage de fin d'études de 6 mois à partir de février 2027**, en systèmes embarqués ou en robotique, en Île-de-France.
 
 [Me contacter sur LinkedIn](https://www.linkedin.com/in/salimbouateli)
 
